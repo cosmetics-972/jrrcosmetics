@@ -408,8 +408,8 @@ btns.forEach(function(b){
 <!-- /JR-CATEGORIES-V1 -->
 <!-- PRODUITS-AUTONOMES-JR: produits publies par Waiade depuis son back office -->
 <script>
-(function(){var U="https://xkbejnlijnwselgkpsnkh.supabase.co",K="sb_publishable_1kQMRUCLihH4eX8nIMavuA_FW-xiYDI",SITE="jrrcosmetics",WA="596696058325";
-fetch(U+"/rest/v1/produits_jr?select=*&order=publie_le.desc",{headers:{apikey:K,Authorization:"Bearer "+K}})
+(function(){var U="https://xkbejnljnwselgkpsnkh.supabase.co",K="sb_publishable_1kQMRUCLihH4eX8nIMavuA_FW-xiYDI",SITE="jrrcosmetics",WA="596696058325";
+fetch(U+"/rest/v1/produits_jr?select=*&order=publie_le.desc",{headers:{apikey:K}})
 .then(function(r){return r.ok?r.json():[]}).then(function(rows){
 var mine=(rows||[]).filter(function(x){return (x.sites||[]).indexOf(SITE)>-1});if(!mine.length)return;
 var esc=function(s){return String(s||"").replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
