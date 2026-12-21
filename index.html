@@ -164,6 +164,11 @@ body img{object-fit:contain!important;object-position:center center!important}
 .hero img,.hero-img img,.hero-photo img,header img,.banner img{height:auto!important;max-height:none!important;padding:0!important;background:transparent!important}
 </style></head>
 <body style="margin:0;font-family:Arial,sans-serif;background:#fff7f9;color:#2b1220">
+<!-- frais-livraison-visible-v2 -->
+<div id="frais-livraison-banner" style="background:#fff3d6;color:#5b2333;border-bottom:2px solid #d4af37;padding:10px 14px;text-align:center;font-family:Arial,sans-serif;font-size:15px;font-weight:700;line-height:1.4"><a href="#frais-livraison-waiade" style="color:#5b2333;text-decoration:underline">🚚 Frais de livraison : Martinique 12 € · Guadeloupe/Guyane dès 10,90 € · France dès 16,90 € · offerte dès 200 € — voir le détail ↓</a></div>
+<script>(function(){var NOTE="+ frais de livraison : Martinique 12 € · Guadeloupe/Guyane dès 10,90 € · France dès 16,90 € · offerte dès 200 € d&#x27;achat";function add(){document.querySelectorAll('p,div,span,strong').forEach(function(el){if(el.dataset.fraisDone)return;var t=(el.textContent||'').trim();if(t.length>42)return;if(!/^\d{1,4}[,.]\d{2}\s*€/.test(t))return;if(el.closest('#frais-livraison-waiade,#frais-livraison-banner'))return;if(el.querySelector('p,div'))return;el.dataset.fraisDone='1';var n=document.createElement('p');n.className='frais-livraison-note';n.style.cssText='font-size:13px;color:#6b4a2f;margin:4px 0 10px;line-height:1.4;font-family:Arial,sans-serif';n.innerHTML=NOTE+' <a href="#frais-livraison-waiade" style="color:#8a5a33;text-decoration:underline">détail</a>';el.insertAdjacentElement('afterend',n);});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();setTimeout(add,800);setTimeout(add,2500);try{new MutationObserver(function(){clearTimeout(window.__fraisT);window.__fraisT=setTimeout(add,400);}).observe(document.body,{childList:true,subtree:true});}catch(e){}})();</script>
+<!-- /frais-livraison-visible-v2 -->
+
 <!-- Offre Noël JR -15% NOEL15 (20 dec 2026, jusqu'au 31 dec 2026 23h59) -->
 <div id="jr-noel15-banner" role="region" aria-label="Noël chez JR, moins 15 pour cent avec le code NOEL15" style="background:linear-gradient(90deg,#8e0e4a,#c2185b 55%,#8e0e4a);color:#fff;text-align:center;padding:14px 16px;font-family:Arial,sans-serif;border-bottom:3px solid #d4af37;box-sizing:border-box">
   <div style="font-size:13px;letter-spacing:3px;color:#f6d98a;font-weight:bold">✨ NOËL CHEZ JR ✨</div>
@@ -359,14 +364,13 @@ body img{object-fit:contain!important;object-position:center center!important}
 
 
 <section id="jr-prete-commande" style="max-width:980px;margin:36px auto;padding:36px 22px;text-align:center;background:linear-gradient(135deg,#fff7f9,#f7dbe7,#fdf3e7);border:2px solid #c99700;border-radius:28px;color:#2b1220"><h2 style="margin:0 0 12px;font-size:32px;color:#5b1230">Prête à passer commande ?</h2><p style="font-size:19px;line-height:1.6;margin:0 auto 24px;max-width:760px">Choisis ton produit, choisis ton paiement par lien WhatsApp, reçois un suivi personnalisé.</p><a href="https://wa.me/596696058325?text=Bonjour%20JR%20Cosm%C3%A9tiques%2C%20je%20suis%20pr%C3%AAte%20%C3%A0%20passer%20commande%2C%20pouvez-vous%20m%27envoyer%20le%20lien%20de%20paiement%20%3F" target="_blank" rel="noopener" style="display:inline-block;background:linear-gradient(135deg,#c99700,#e6c65c);color:#2b1220;padding:18px 38px;border-radius:999px;text-decoration:none;font-weight:900;font-size:20px;letter-spacing:.05em;box-shadow:0 14px 30px rgba(201,151,0,.4)">COMMANDER MAINTENANT</a></section>
-<section id="frais-livraison-waiade" style="max-width:980px;margin:32px auto;padding:24px 20px;background:#fff8f2;color:#24151c;border:2px solid #d4af37;border-radius:20px;font-family:Arial,sans-serif;line-height:1.55">
-<h2 style="text-align:center;color:#b03060;margin:0 0 16px">🚚 FRAIS D'ENVOI &amp; LIVRAISON</h2>
+<section id="frais-livraison-waiade" style="max-width:980px;margin:32px auto;padding:24px 20px;background:#fff8f2;color:#4a2432;border:2px solid #d4af37;border-radius:20px;font-family:Arial,sans-serif;line-height:1.55">
+<h2 style="text-align:center;margin:0 0 16px">🚚 FRAIS D'ENVOI &amp; LIVRAISON</h2>
 <p><strong>Martinique — livraison locale (97200, 97232) :</strong> 12,00 €, secteur Lamentin, Fort-de-France et Ducos uniquement, sous 48h (2 jours après la commande).</p>
 <p><strong>Guadeloupe &amp; Guyane :</strong> 0 à 0,5 kg : 10,90 € · 0,5 à 2 kg : 14,90 € · 2 à 5 kg : 17,90 € · 5 kg et plus : 27,90 €.</p>
 <p><strong>France métropolitaine — Colissimo suivi :</strong> 0 à 1 kg : 16,90 € · 1 kg et plus : 19,90 €. Délai indicatif : 15 à 20 jours après l'expédition, hors jours fériés et délais de douane.</p>
-<p><strong>Retrait :</strong> après confirmation de votre commande sur WhatsApp 0696 058325. Lieu : JR Cosmetics, 97232 Main Propre. Frais de préparation / livraison : 12 € hors site.</p>
-<p style="text-align:center;font-weight:bold">Commande et confirmation : WhatsApp 0696 058325</p>
-</section>
+<p><strong>Livraison offerte dès 200 € d'achat.</strong></p><p><strong>Retrait :</strong> après confirmation de ta commande sur WhatsApp 0696 058325. Frais de préparation / livraison : 12 € hors site.</p>
+<p>Commande et confirmation : WhatsApp 0696 058325.</p></section>
 
 <!-- JR-CATEGORIES-V1 -->
 <style>#jr-cat-bar{position:sticky;top:0;z-index:9999;background:#7a1f4d;border-bottom:2px solid #d4af37;padding:10px 8px;overflow-x:auto;white-space:nowrap;text-align:center;scrollbar-width:none}#jr-cat-bar::-webkit-scrollbar{display:none}#jr-cat-bar button{background:#fff;color:#7a1f4d;border:1px solid #d4af37;border-radius:999px;padding:8px 14px;margin:0 4px;font-weight:700;font-size:14px;cursor:pointer}#jr-cat-bar button.jr-cat-actif{background:#d4af37;color:#3d0f26}</style>
@@ -466,4 +470,70 @@ p.addEventListener('click',function(e){if(e.target===p)close();});
 })();
 </script>
 <!-- /Popup -10% BIENVENUE10 -->
+<!-- Frais de livraison visibles sous chaque produit JR (21 dec 2026) -->
+<style>
+.jr-livraison-produit{display:block;margin:10px auto 12px;padding:9px 11px;background:#fff8f2;border:1.5px solid #d4af37;border-radius:12px;color:#4a2436;font-size:13.5px;line-height:1.45;text-align:left;max-width:520px}
+.jr-livraison-produit strong{color:#b3125f}
+.jr-livraison-produit a{color:#b3125f;font-weight:700;text-decoration:underline}
+</style>
+<script>
+(function(){
+var TEXTE='<strong>🚚 Frais de livraison :</strong> Martinique <strong>12 €</strong> (97200/97232, Lamentin, Fort-de-France, Ducos, sous 48 h) • Guadeloupe/Guyane <strong>dès 10,90 €</strong> selon le poids • France métropolitaine Colissimo <strong>16,90 €</strong> jusqu\u2019à 1 kg, <strong>19,90 €</strong> au-delà • <strong>Livraison offerte dès 200 € d\u2019achat</strong> • Retrait après confirmation sur WhatsApp. <a href="#frais-livraison-waiade">Détail des frais selon le poids</a>';
+var TEXTE_DIGITAL='<strong>📩 Produit numérique :</strong> envoi après paiement, pas de frais de livraison.';
+function estDigital(carte){
+  var titre=carte.querySelector('h2,h3,h4');
+  var t=titre?titre.textContent:'';
+  var tout=carte.textContent||'';
+  if(/e-?book/i.test(t))return true;
+  if(/(programme|guide)/i.test(t)&&/(pdf|numérique|numerique)/i.test(tout))return true;
+  return false;
+}
+function ajouter(carte,lien){
+  if(!carte||carte.querySelector(':scope > .jr-livraison-produit, :scope .jr-livraison-produit'))return;
+  if(carte.getAttribute('data-jr-livraison')==='1')return;
+  carte.setAttribute('data-jr-livraison','1');
+  var bloc=document.createElement('p');
+  bloc.className='jr-livraison-produit';
+  bloc.innerHTML=estDigital(carte)?TEXTE_DIGITAL:TEXTE;
+  var prix=null;
+  var candidats=carte.querySelectorAll('p,div,span,strong');
+  for(var i=0;i<candidats.length;i++){
+    var el=candidats[i];
+    var txt=(el.textContent||'').trim();
+    if(txt.length<=90&&/\d+[.,]\d{2}\s*€/.test(txt)&&!el.querySelector('a')){prix=el;break;}
+  }
+  if(prix&&prix.parentNode){prix.parentNode.insertBefore(bloc,prix.nextSibling);}
+  else if(lien&&lien.parentNode){lien.parentNode.insertBefore(bloc,lien);}
+  else{carte.appendChild(bloc);}
+}
+function traiter(){
+  var liens=document.querySelectorAll('a[href*="wa.me/596696058325"],a[href*="pay.sumup.com"]');
+  liens.forEach(function(lien){
+    var noeud=lien.parentElement;
+    for(var niveau=0;noeud&&niveau<7;niveau++,noeud=noeud.parentElement){
+      if(!/^(DIV|ARTICLE|LI)$/.test(noeud.tagName))continue;
+      var titres=noeud.querySelectorAll('h2,h3,h4');
+      var texte=noeud.textContent||'';
+      if(titres.length===1&&texte.length<3000&&(/\d+[.,]\d{2}\s*€/.test(texte)||/prix/i.test(texte))){
+        ajouter(noeud,lien);
+        break;
+      }
+      if(titres.length>1)break;
+    }
+  });
+}
+var enCours=false;
+function planifier(){
+  if(enCours)return;enCours=true;
+  setTimeout(function(){enCours=false;traiter();},250);
+}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',traiter);}else{traiter();}
+setTimeout(traiter,900);
+setTimeout(traiter,2600);
+if(window.MutationObserver&&document.body){
+  new MutationObserver(planifier).observe(document.body,{childList:true,subtree:true});
+}
+})();
+</script>
+<!-- /Frais de livraison visibles sous chaque produit JR -->
 </body></html>
